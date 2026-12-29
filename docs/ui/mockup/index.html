@@ -228,9 +228,9 @@ kbd{
 <header class="head">
   <p class="eyebrow">hubctl / one-page interface</p>
   <h1>hubctl - interface reference</h1>
-  <p class="lede">hubctl is one page: USB Control, a live list of four ports with power, data, voltage, current and watts. <code>m</code> opens a menu over the port list; Device, Settings and Help are reached from it; <code>a</code> opens the selected port's policy. Enter on a port opens its detail page, with the downstream device when this host sees it. Automatic control is per port: cycle, over- and under-current trips that each cut or cycle, low-current recovery and a daily schedule; it writes only while the link is live and the mode is normal. The app sets no background; header and footer are reverse video, and colour appears only on state values.</p>
+  <p class="lede">hubctl is one page: USB Control, a live list of four ports with power, data, voltage, current and watts. <code>m</code> opens a menu over the port list; Device, Settings, Help and Log are reached from it; <code>a</code> opens the selected port's policy. Enter on a port opens its detail page, with the downstream device when this host sees it, and <code>h</code> there opens that port's recorded samples. The log lists the last 200 events newest first and names the directory its files are in. Automatic control is per port: cycle, over- and under-current trips that each cut or cycle, low-current recovery and a daily schedule; it writes only while the link is live and the mode is normal. The app sets no background; header and footer are reverse video, and colour appears only on state values.</p>
   <div class="meta">
-    <span>18 frames</span>
+    <span>23 frames</span>
     <span>80x24 baseline</span>
     <span>60x16 minimum</span>
     <span>terminal default</span>
@@ -612,7 +612,7 @@ kbd{
   </section>
 
 <section class="group" aria-labelledby="g-menu">
-  <div class="group-head"><h2 id="g-menu">Menu</h2><span>B, I</span></div>
+  <div class="group-head"><h2 id="g-menu">Menu</h2><span>B, I, S</span></div>
   <div class="frames">
 
     <figure class="term edge-ok">
@@ -626,7 +626,7 @@ kbd{
 <span class="bd">│</span>   <span class="sel">Device </span>                                                                    <span class="bd">│</span>
 <span class="bd">│</span>   <span class="lab">Settings    </span>                                                               <span class="bd">│</span>
 <span class="bd">│</span>   <span class="lab">Help        </span>                                                               <span class="bd">│</span>
-<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">Log         </span>                                                               <span class="bd">│</span>
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
@@ -660,7 +660,7 @@ kbd{
 <span class="bd">│</span>  <span class="sel">Device </span>                                                 <span class="bd">│</span>
 <span class="bd">│</span>  <span class="lab">Settings    </span>                                            <span class="bd">│</span>
 <span class="bd">│</span>  <span class="lab">Help        </span>                                            <span class="bd">│</span>
-<span class="bd">│</span>                                                          <span class="bd">│</span>
+<span class="bd">│</span>  <span class="lab">Log         </span>                                            <span class="bd">│</span>
 <span class="bd">│</span>                                                          <span class="bd">│</span>
 <span class="bd">│</span>                                                          <span class="bd">│</span>
 <span class="bd">│</span>                                                          <span class="bd">│</span>
@@ -673,6 +673,40 @@ kbd{
 <span class="bd">│</span><span class="bar">SPACE open   m close   q close                            </span><span class="bd">│</span></pre>
       </div>
       <figcaption class="notes"><p>The menu at 60x16. Device is row 3, last row 15 and the footer row 16. The same keys apply; nothing is clipped.</p></figcaption>
+    </figure>
+
+    <figure class="term edge-ok">
+      <div class="term-bar">
+        <span class="term-label"><span class="term-key">S</span>menu - Log selected</span>
+        <span class="term-size">80x24</span>
+      </div>
+      <div class="screen">
+<pre class="frame" role="img" aria-label="Frame S: menu with four items, Log selected, 24 rows by 80 columns."><span class="bd">│</span><span class="bar">HUBCTL  MENU                                                           </span><span class="hs ok"> live </span><span class="bar"> </span><span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">Device      </span>                                                               <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">Settings    </span>                                                               <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">Help        </span>                                                               <span class="bd">│</span>
+<span class="bd">│</span>   <span class="sel">Log </span>                                                                       <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">USB2 off - echo</span>   <span class="dm">port </span>/dev/ttyACM0   normal   <span class="ok">live</span><span class="dm">   poll 1.0 s</span>   <span class="bd">│</span>
+<span class="bd">│</span><span class="bar">SPACE open   m close   q close                                                </span><span class="bd">│</span></pre>
+      </div>
+      <figcaption class="notes"><p>The menu now holds four items. k from Device wraps to Log, which opens the event list; j and k wrap between items. Space or Enter opens the selection; m, Esc or q closes the menu and returns to the port list.</p></figcaption>
     </figure>
 
   </div>
@@ -792,9 +826,9 @@ kbd{
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">connected HBP_USB2_4CH on</span>   <span class="dm">port </span>/dev/ttyACM0   1a86:fe0c   <span class="ok">live</span>   <span class="bd">│</span>
-<span class="bd">│</span><span class="bar">SPACE back   q back                                                           </span><span class="bd">│</span></pre>
+<span class="bd">│</span><span class="bar">SPACE back   h history   q back                                               </span><span class="bd">│</span></pre>
       </div>
-      <figcaption class="notes"><p>Enter on a port opens its detail page. It names the port, shows the live reading with one labelled field per value, and, while data is on, the device this host sees on that port. With data off the usb row says so. Enter, q or Esc returns to control; nothing here writes.</p></figcaption>
+      <figcaption class="notes"><p>Enter on a port opens its detail page. It names the port, shows the live reading with one labelled field per value, and, while data is on, the device this host sees on that port. With data off the usb row says so. Enter, q or Esc returns to control and h opens this port's recorded samples; nothing here writes.</p></figcaption>
     </figure>
     <figure class="term edge-ok">
       <div class="term-bar">
@@ -825,9 +859,9 @@ kbd{
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>                                                                              <span class="bd">│</span>
 <span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">connected HBP_USB2_4CH on</span>   <span class="dm">port </span>/dev/ttyACM0   1a86:fe0c   <span class="ok">live</span>   <span class="bd">│</span>
-<span class="bd">│</span><span class="bar">SPACE back   q back                                                           </span><span class="bd">│</span></pre>
+<span class="bd">│</span><span class="bar">SPACE back   h history   q back                                               </span><span class="bd">│</span></pre>
       </div>
-      <figcaption class="notes"><p>When D+/D- is on and the device enumerates on this host, the detail page adds its VID:PID and product string. With data off, or nothing found, the usb row says why and the product row stays blank.</p></figcaption>
+      <figcaption class="notes"><p>When D+/D- is on and the device enumerates on this host, the detail page adds its VID:PID and product string. With data off, or nothing found, the usb row says why and the product row stays blank. h opens the stored samples for this port.</p></figcaption>
     </figure>
 
 
@@ -870,6 +904,141 @@ kbd{
 <span class="bd">│</span><span class="bar">ENTER edit   SPACE change   q back                                            </span><span class="bd">│</span></pre>
       </div>
       <figcaption class="notes"><p>Settings, reached from the menu. j and k choose port or poll; Space or Left/Right steps the value and Enter types a poll interval. Changing the port closes the link and reopens at the new endpoint; changing poll takes effect on the next cycle. The poll and the rules are saved for the next run. q, Esc and m return to control.</p></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section class="group" aria-labelledby="g-log">
+  <div class="group-head"><h2 id="g-log">Log and history</h2><span>T - W</span></div>
+  <div class="frames">
+
+    <figure class="term edge-ok">
+      <div class="term-bar">
+        <span class="term-label"><span class="term-key">T</span>log - events</span>
+        <span class="term-size">80x24</span>
+      </div>
+      <div class="screen">
+<pre class="frame" role="img" aria-label="Frame T: Log page, eighteen events newest first, the log directory on row 3, 24 rows by 80 columns."><span class="bd">│</span><span class="bar">HUBCTL  LOG                                                            </span><span class="hs ok"> live </span><span class="bar"> </span><span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">log</span>         <span class="dm">~/.local/state/hubctl/log</span>                                      <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">time</span>      <span class="dm">port</span>  <span class="dm">event</span>   <span class="dm">state</span>      <span class="dm">source</span>    <span class="dm">result</span>    <span class="dm">detail</span>              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:07</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:55</span>  USB2  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:53</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:41</span>  USB2  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:39</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:30:22</span>  USB4  link    <span class="ok">connected</span>  <span class="dm">system</span>    <span class="dm">ok</span>        <span class="dm">045e:028e</span>           <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:29:58</span>  USB4  data    <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x08 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:29:58</span>  USB4  power   <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x00 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:27:04</span>  USB3  data    <span class="dm">off</span>        <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x08 off</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:26:31</span>  USB2  config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">retry 30 s</span>          <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:26:02</span>  USB1  link    <span class="er">lost</span>       <span class="dm">external</span>  <span class="dm">ok</span>        <span class="dm">no reply</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:25:44</span>        config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">poll 0.5 s</span>          <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:25:44</span>        config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">port ttyACM0</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:24:10</span>  USB3  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">schedule</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:22:37</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="er">refused</span>   <span class="dm">interlock</span>           <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:21:19</span>  USB1  power   <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x00 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:19:03</span>  USB4  data    <span class="dm">off</span>        <span class="dm">manual</span>    <span class="er">mismatch</span>  <span class="dm">echo differs</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:18:47</span>  USB4  data    <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x08 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">USB2 off - echo</span>   <span class="dm">port </span>/dev/ttyACM0   normal   <span class="ok">live</span>   <span class="dm">poll 1.0 s</span>   <span class="bd">│</span>
+<span class="bd">│</span><span class="bar">j/k scroll   SPACE back   q back                                              </span><span class="bd">│</span></pre>
+      </div>
+      <figcaption class="notes"><p>Log is the fourth menu item. The newest event is the top row; j and k scroll the 200-event window and wrap. Time, port, event, state, source, result and detail each keep a fixed column and the detail takes the rest. The log directory sits on row 3 so the files can be found.</p></figcaption>
+    </figure>
+
+    <figure class="term edge-ok">
+      <div class="term-bar">
+        <span class="term-label"><span class="term-key">U</span>log - 60x16</span>
+        <span class="term-size">60x16</span>
+      </div>
+      <div class="screen">
+<pre class="frame" role="img" aria-label="Frame U: Log page at the minimum size, source dropped and event and state merged, 16 rows by 60 columns."><span class="bd">│</span><span class="bar">HUBCTL  LOG                                        </span><span class="hs ok"> live </span><span class="bar"> </span><span class="bd">│</span>
+<span class="bd">│</span>                                                          <span class="bd">│</span>
+<span class="bd">│</span>  <span class="lab">log</span>         <span class="dm">~/.local/state/hubctl/log</span>                   <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">time</span>      <span class="dm">port</span>  <span class="dm">event/state</span>     <span class="dm">result</span>    <span class="dm">detail</span>        <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:32:07</span>  USB2  <span class="dm">power off</span>       <span class="dm">ok</span>        <span class="dm">overcurrent</span>   <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:31:55</span>  USB2  <span class="ok">power on</span>        <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>  <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:31:53</span>  USB2  <span class="dm">power off</span>       <span class="dm">ok</span>        <span class="dm">overcurrent</span>   <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:31:41</span>  USB2  <span class="ok">power on</span>        <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>  <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:31:39</span>  USB2  <span class="dm">power off</span>       <span class="dm">ok</span>        <span class="dm">overcurrent</span>   <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:30:22</span>  USB4  <span class="ok">link connected</span>  <span class="dm">ok</span>        <span class="dm">045e:028e</span>     <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:29:58</span>  USB4  <span class="ok">data on</span>         <span class="dm">ok</span>        <span class="dm">0x08 on</span>       <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:29:58</span>  USB4  <span class="ok">power on</span>        <span class="dm">ok</span>        <span class="dm">0x00 on</span>       <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:27:04</span>  USB3  <span class="dm">data off</span>        <span class="dm">ok</span>        <span class="dm">0x08 off</span>      <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">14:26:31</span>  USB2  config changed  <span class="dm">ok</span>        <span class="dm">retry 30 s</span>    <span class="bd">│</span>
+<span class="bd">│</span>  <span class="dm">last</span>    <span class="ok">USB2 off -</span>   <span class="dm">port </span>/dev/ttyACM0   normal   <span class="ok">live</span>  <span class="bd">│</span>
+<span class="bd">│</span><span class="bar">j/k scroll   SPACE back   q back                          </span><span class="bd">│</span></pre>
+      </div>
+      <figcaption class="notes"><p>At 60x16 source is dropped and event and state share one cell, which keeps 12 columns for the detail; ten events fit. The status sheds the poll, so the last line keeps a ten-column action and the rails never move.</p></figcaption>
+    </figure>
+
+    <figure class="term edge-err">
+      <div class="term-bar">
+        <span class="term-label"><span class="term-key">V</span>log - write failed</span>
+        <span class="term-size">80x24</span>
+      </div>
+      <div class="screen">
+<pre class="frame" role="img" aria-label="Frame V: Log page with a logging failure, the message wrapped under the path, LOG! in the footer, 24 rows by 80 columns."><span class="bd">│</span><span class="bar">HUBCTL  LOG                                                            </span><span class="hs ok"> live </span><span class="bar"> </span><span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="lab">log</span>         <span class="dm">~/.local/state/hubctl/log</span>                                      <span class="bd">│</span>
+<span class="bd">│</span>   <span class="er">! log failed - [Errno 13] Permission denied:</span>                               <span class="bd">│</span>
+<span class="bd">│</span>     <span class="er">'/home/shaun/.local/state/hubctl/events.jsonl'</span>                           <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">time</span>      <span class="dm">port</span>  <span class="dm">event</span>   <span class="dm">state</span>      <span class="dm">source</span>    <span class="dm">result</span>    <span class="dm">detail</span>              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:07</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:55</span>  USB2  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:53</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:41</span>  USB2  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">retry 1 of 3</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:39</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">overcurrent</span>         <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:30:22</span>  USB4  link    <span class="ok">connected</span>  <span class="dm">system</span>    <span class="dm">ok</span>        <span class="dm">045e:028e</span>           <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:29:58</span>  USB4  data    <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x08 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:29:58</span>  USB4  power   <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x00 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:27:04</span>  USB3  data    <span class="dm">off</span>        <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x08 off</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:26:31</span>  USB2  config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">retry 30 s</span>          <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:26:02</span>  USB1  link    <span class="er">lost</span>       <span class="dm">external</span>  <span class="dm">ok</span>        <span class="dm">no reply</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:25:44</span>        config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">poll 0.5 s</span>          <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:25:44</span>        config  changed    <span class="dm">config</span>    <span class="dm">ok</span>        <span class="dm">port ttyACM0</span>        <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:24:10</span>  USB3  power   <span class="ok">on</span>         <span class="dm">auto</span>      <span class="dm">ok</span>        <span class="dm">schedule</span>            <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:22:37</span>  USB2  power   <span class="dm">off</span>        <span class="dm">auto</span>      <span class="er">refused</span>   <span class="dm">interlock</span>           <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:21:19</span>  USB1  power   <span class="ok">on</span>         <span class="dm">manual</span>    <span class="dm">ok</span>        <span class="dm">0x00 on</span>             <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">USB2 off - echo</span>   <span class="dm">port </span>/dev/ttyACM0   normal   <span class="ok">live</span>   <span class="dm">poll 1.0 s</span>   <span class="bd">│</span>
+<span class="bd">│</span><span class="bar">j/k scroll   SPACE back   q back                                       </span><span class="hs er"> LOG! </span><span class="bar"> </span><span class="bd">│</span></pre>
+      </div>
+      <figcaption class="notes"><p>While a write fails the full message wraps under the path in at most three rows, and LOG! sits at the right end of every footer on every screen, including no device. Events recorded before the failure still show, and the last line keeps its result.</p></figcaption>
+    </figure>
+
+    <figure class="term edge-ok">
+      <div class="term-bar">
+        <span class="term-label"><span class="term-key">W</span>history - samples</span>
+        <span class="term-size">80x24</span>
+      </div>
+      <div class="screen">
+<pre class="frame" role="img" aria-label="Frame W: History page for USB PORT 2, nineteen samples newest first, 24 rows by 80 columns."><span class="bd">│</span><span class="bar">HUBCTL  HISTORY - USB PORT 2                                           </span><span class="hs ok"> live </span><span class="bar"> </span><span class="bd">│</span>
+<span class="bd">│</span>                                                                              <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">time</span>                    <span class="dm">voltage</span>              <span class="dm">current</span>               <span class="dm">watts</span>   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:07</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:06</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:05</span>                 5.01 V               0.22 A              1.10 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:04</span>                 5.02 V               0.22 A              1.10 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:03</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:02</span>                 5.03 V               0.21 A              1.06 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:01</span>                 5.02 V               0.20 A              1.00 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:32:00</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:59</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:58</span>                 5.01 V               0.23 A              1.15 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:57</span>                 5.02 V               0.22 A              1.10 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:56</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:55</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:54</span>                 5.02 V               0.20 A              1.00 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:53</span>                 5.01 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:52</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:51</span>                 5.02 V               0.22 A              1.10 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:50</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">14:31:49</span>                 5.02 V               0.21 A              1.05 W   <span class="bd">│</span>
+<span class="bd">│</span>   <span class="dm">last</span>    <span class="ok">USB2 off - echo</span>   <span class="dm">port </span>/dev/ttyACM0   normal   <span class="ok">live</span>   <span class="dm">poll 1.0 s</span>   <span class="bd">│</span>
+<span class="bd">│</span><span class="bar">j/k scroll   SPACE back   q back                                              </span><span class="bd">│</span></pre>
+      </div>
+      <figcaption class="notes"><p>h on the port detail page opens the samples for that port. Newest first, one row per completed poll: time, voltage, current and watts in the same format as the port row. j and k scroll and wrap; q, Esc or h return to the detail page.</p></figcaption>
     </figure>
 
   </div>
@@ -918,21 +1087,22 @@ kbd{
   <div class="table-wrap">
     <table class="ref">
       <thead>
-        <tr><th scope="col">Key</th><th scope="col">Control</th><th scope="col">Port detail</th><th scope="col">Port policy</th><th scope="col">Menu</th><th scope="col">Settings</th><th scope="col">Device</th><th scope="col">Help</th></tr>
+        <tr><th scope="col">Key</th><th scope="col">Control</th><th scope="col">Port detail</th><th scope="col">Port policy</th><th scope="col">Menu</th><th scope="col">Settings</th><th scope="col">Device</th><th scope="col">Help</th><th scope="col">Log</th><th scope="col">History</th></tr>
       </thead>
       <tbody>
-        <tr><td><kbd>j</kbd> / <kbd>k</kbd></td><td>select port</td><td>-</td><td>select row</td><td>select item</td><td>select setting</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>-</td><td>-</td><td>change value</td><td>-</td><td>change value</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>?</kbd></td><td>-</td><td>-</td><td>auto help</td><td>-</td><td>auto help</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>Enter</kbd></td><td>open port detail</td><td>back</td><td>back</td><td>open item</td><td>back</td><td>back</td><td>back</td></tr>
-        <tr><td><kbd>a</kbd></td><td>open this port's policy</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>p</kbd></td><td>pause automation</td><td>-</td><td>pause automation</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>Space</kbd></td><td>toggle power</td><td>change value</td><td>back</td><td>open item</td><td>change value</td><td>back</td><td>back</td></tr>
-        <tr><td><kbd>d</kbd></td><td>toggle data</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-        <tr><td><kbd>m</kbd></td><td>open menu</td><td>back to control</td><td>back to control</td><td>close</td><td>back to control</td><td>back to control</td><td>back to control</td></tr>
-        <tr><td><kbd>r</kbd></td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td></tr>
-        <tr><td><kbd>q</kbd> / <kbd>Esc</kbd></td><td>quit</td><td>back</td><td>back</td><td>close</td><td>back</td><td>back</td><td>back</td></tr>
-        <tr><td><kbd>Ctrl-C</kbd></td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td></tr>
+        <tr><td><kbd>j</kbd> / <kbd>k</kbd></td><td>select port</td><td>-</td><td>select row</td><td>select item</td><td>select setting</td><td>-</td><td>-</td><td>scroll</td><td>scroll</td></tr>
+        <tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>-</td><td>-</td><td>change value</td><td>-</td><td>change value</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+        <tr><td><kbd>?</kbd></td><td>-</td><td>-</td><td>auto help</td><td>-</td><td>auto help</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>open port detail</td><td>back</td><td>back</td><td>open item</td><td>back</td><td>back</td><td>back</td><td>back</td><td>back</td></tr>
+        <tr><td><kbd>a</kbd></td><td>open this port's policy</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+        <tr><td><kbd>p</kbd></td><td>pause automation</td><td>-</td><td>pause automation</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+        <tr><td><kbd>Space</kbd></td><td>toggle power</td><td>change value</td><td>back</td><td>open item</td><td>change value</td><td>back</td><td>back</td><td>back</td><td>back</td></tr>
+        <tr><td><kbd>d</kbd></td><td>toggle data</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+        <tr><td><kbd>h</kbd></td><td>-</td><td>open history</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>back</td></tr>
+        <tr><td><kbd>m</kbd></td><td>open menu</td><td>back to control</td><td>back to control</td><td>close</td><td>back to control</td><td>back to control</td><td>back to control</td><td>back to control</td><td>back to control</td></tr>
+        <tr><td><kbd>r</kbd></td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td><td>refresh</td></tr>
+        <tr><td><kbd>q</kbd> / <kbd>Esc</kbd></td><td>quit</td><td>back</td><td>back</td><td>close</td><td>back</td><td>back</td><td>back</td><td>back</td><td>back</td></tr>
+        <tr><td><kbd>Ctrl-C</kbd></td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td><td>quit</td></tr>
       </tbody>
     </table>
   </div>

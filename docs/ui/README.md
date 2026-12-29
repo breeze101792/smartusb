@@ -7,7 +7,8 @@ the visual truth.
 | ID | Document | Purpose | Status |
 | --- | --- | --- | --- |
 | UI-MENU-002 | [menu.md](./menu.md) | Page spec: frame, menu, Device, states, keys, tokens | Implemented |
-| — | [mockup/index.html](./mockup/index.html) | Reference rendering of the sixteen frames | Approved |
+| UI-LOG-001 | [log.md](./log.md) | Log and History: event list, sample history, log path, logging-failure marker | Approved |
+| — | [mockup/index.html](./mockup/index.html) | Reference rendering of the twenty-three frames | Approved |
 | — | [Software architecture](../architecture/overview.html) | Layer and module view | Implemented |
 
 ## What shapes the screen
